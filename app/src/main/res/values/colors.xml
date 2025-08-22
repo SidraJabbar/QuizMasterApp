@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="quizPrimary">#1A237E</color> <!-- Dark Blue -->
+    <color name="quizText">#1A237E</color>    <!-- Matching Text Color -->
+</resources>

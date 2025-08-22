@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "3761213922",
+    "project_id": "quizmaster-38ab2",
+    "storage_bucket": "quizmaster-38ab2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:3761213922:android:5fa79ae628a891ad0a29bb",
+        "android_client_info": {
+          "package_name": "com.example.quizmaster"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAe0mmi6kAPzG0vDLidbHnen07iTLKyP4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

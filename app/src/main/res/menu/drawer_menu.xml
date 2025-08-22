@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_computer_science"
+        android:title="Computer Science" />
+    <item
+        android:id="@+id/nav_islamic"
+        android:title="Islamic" />
+    <item
+        android:id="@+id/nav_history"
+        android:title="History" />
+    <item
+        android:id="@+id/nav_movies"
+        android:title="Movies" />
+    <item
+        android:id="@+id/nav_feedback"
+        android:title="Feedback" />
+    <item
+        android:id="@+id/nav_settings"
+        android:title="Settings" />
+</menu>
